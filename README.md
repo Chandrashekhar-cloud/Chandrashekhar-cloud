@@ -68,9 +68,8 @@ chandrashekhar@github:~$ ./start.sh
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/0969da/Chandrashekhar-cloud" alt="GitHub Contribution Chart" width="100%"/>
+  <img src="https://ghchart.rshah.org/Chandrashekhar-cloud" alt="GitHub Contribution Graph" />
 </p>
-
 ---
 
 ### 🎯 Focus Areas
