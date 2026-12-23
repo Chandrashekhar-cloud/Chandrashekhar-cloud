@@ -14,9 +14,17 @@ chandrashekhar@github:~$ ./start.sh
 ```
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/chandrashekhar-cloud"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="https://personalportfolio-livid-one.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:chandrashekharhs653@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://linkedin.com/in/chandrashekhar-cloud">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="35" />
+  </a>
+  &nbsp;
+  <a href="https://chandrashekhar-cloud.vercel.app">
+    <img src="https://img.icons8.com/fluency/48/domain.png" height="35" />
+  </a>
+  &nbsp;
+  <a href="mailto:chandrashekharhs653@gmail.com">
+    <img src="https://img.icons8.com/fluency/48/gmail.png" height="35" />
+  </a>
 </p>
 
 ---
