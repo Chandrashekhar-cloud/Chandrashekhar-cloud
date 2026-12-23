@@ -3,67 +3,57 @@ chandrashekhar@github:~$ whoami
 Chandrashekhar H S
 
 chandrashekhar@github:~$ cat about.txt
-Cloud & Site Reliability Engineering | Infrastructure · Observability · Automation
+Cloud · DevOps · SRE | Infrastructure · Observability · Automation
 
 chandrashekhar@github:~$ echo $MISSION
 Build reliable, observable, and automated cloud infrastructure.
 
-chandrashekhar@github:~$ sudo ./start.sh --mode=production
-[ OK ] linux   [ OK ] aws        [ OK ] terraform
-[ OK ] docker  [ OK ] ci-cd      [ OK ] observability
+chandrashekhar@github:~$ ./start.sh
+[ OK ] linux   [ OK ] aws     [ OK ] docker
+[ OK ] bash    [ OK ] ci      [ OK ] observability
 ```
 
 <p align="center">
-  <a href="mailto:chandrashekharhs653@gmail.com" title="Email">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="48" height="48" align="middle"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/chandrashekhar-cloud" title="LinkedIn">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="48" height="48" align="middle"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://personalportfolio-livid-one.vercel.app/" title="Portfolio">
-    <img src="https://skillicons.dev/icons?i=vercel" alt="Portfolio" width="48" height="48" align="middle"/>
-  </a>
+  <a href="https://www.linkedin.com/in/chandrashekhar-cloud"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://personalportfolio-livid-one.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:chandrashekharhs653@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
 ### 👨‍💻 About
 
-- ☁️ I work on cloud infrastructure, CI/CD pipelines, and observability stacks
-- 📊 I build monitoring and alerting systems that surface problems before users do
-- 🐧 I automate Linux operations and system health checks with Bash and Python
+- ☁️ I build projects in cloud infrastructure, CI and observability
+- 📊 I set up monitoring and alerting to catch problems early
+- 🐧 I automate Linux health checks with Bash
 - 🎓 B.E. in Computer Science & Engineering (AI & ML), Sahyadri College of Engineering and Management
 
 ---
 
 ### 🧠 Expertise
 
-**Cloud & Infrastructure**
-`AWS` · `Terraform` · `Docker` · `Nginx` · `Linux`
-
-**CI/CD & Automation**
-`GitHub Actions` · `CI/CD` · `Bash` · `Python` · `Git`
-
-**Observability & Reliability**
-`Prometheus` · `Grafana` · `Loki` · `Alertmanager`
+| ☁️ Cloud & Infrastructure | 🔁 CI & Automation | 📊 Observability |
+|---|---|---|
+| AWS (EC2) | GitHub Actions | Prometheus |
+| Docker | Bash | Grafana |
+| Docker Compose | Python | Loki |
+| Linux | Git | Alertmanager |
 
 ---
 
 ### ⚙️ Technology Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,linux,ubuntu,nginx,git,githubactions,bash,python,prometheus,grafana&perline=6" alt="Technology Stack"/>
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,ubuntu,git,githubactions,bash,python,flask,prometheus,grafana&perline=6" alt="Technology Stack"/>
 </p>
 
 ---
 
 ### 🚀 Selected Work
 
-- **CloudOps Observability Platform:** metrics, logs, and alerting with Prometheus, Grafana, Loki, and Alertmanager
-- **CI/CD Pipeline:** automated build, test, and containerized deployment with GitHub Actions and Docker
-- **Linux SRE Health Monitor:** automated system health checks and reporting using Bash
+- [**CloudOps Observability Platform**](https://github.com/Chandrashekhar-cloud/cloudops-observability-platform): metrics, logs and alerting with Prometheus, Grafana, Loki and Alertmanager
+- [**CI Pipeline: Task Manager API**](https://github.com/Chandrashekhar-cloud/cicd-flask-app): automated tests with GitHub Actions, Docker container, Render deployment
+- [**Linux SRE Health Monitor**](https://github.com/Chandrashekhar-cloud/sre-health-monitor): Bash health checks, Slack alerts and HTML reports
 
 ---
 
@@ -78,8 +68,8 @@ chandrashekhar@github:~$ sudo ./start.sh --mode=production
 ### 🎯 Focus Areas
 
 - Infrastructure as Code with Terraform on AWS
-- Containerized deployments and automated pipelines
-- Monitoring, logging, and alerting for reliability
+- Automated build and deployment pipelines
+- Monitoring, logging and alerting for reliability
 - Linux administration and operational automation
 
 ---
